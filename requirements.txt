@@ -1,0 +1,23 @@
+# Core LangChain packages and LCEL Runnables
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-openai>=1.0,<2.0
+
+# Agent runtime and multi-agent orchestration
+langgraph>=1.0,<2.0
+
+# Tavily web-search tool integration
+langchain-tavily
+
+# Web scraping with BeautifulSoup
+beautifulsoup4
+requests
+lxml
+
+# Environment variable and API-key management
+python-dotenv
+
+tavily-python
+
+rich
+streamlit
