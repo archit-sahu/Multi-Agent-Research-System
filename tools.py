@@ -3,14 +3,11 @@ import requests
 from bs4 import BeautifulSoup
 from tavily import TavilyClient
 import os
-import streamlit as st
 from dotenv import load_dotenv
 from rich import print
 load_dotenv()
 
-tavily_key = os.getenv("TAVILY_API_KEY") or st.secrets["TAVILY_API_KEY"]
-
-tavily = TavilyClient(api_key=tavily_key)
+tavily = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 
 @tool
 def web_search(query : str) -> str:
